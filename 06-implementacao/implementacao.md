@@ -54,7 +54,7 @@ Teste realizado em ambiente Linux/GTK com a aplicação compilada a partir da br
 
 ![Botão Rename na aba Propriedades do Font Manager](print/01-botao-rename-propriedades.jpeg)
 
-**2. Alteração do nome da fonte e a opção `Save` canto inferior direito da aba *Propriedades***
+**2. Alteração do nome da fonte e a opção `Save` exibido no canto inferior direito da aba *Propriedades***
 
 ![Botão Save na aba Propriedades do Font Manager](print/02-botao-save-propriedades.jpeg)
 
